@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Air Purifier Dashboard</title>
+
+  <link rel="stylesheet" href="home.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <h2>Air Purifier</h2>
+  <button class="logout-btn" onclick="logout()">🚪 Logout</button>
+</header>
+
+<main class="container">
+
+  <!-- PM Card -->
+  <div id="pmCard" class="pm-card">
+    <h3>PM2.5 - กรมควบคุมโรค ต.ตลาดขวัญ อ.เมือง, นนทบุรี</h3>
+    <div id="pmValue" class="pm-value">--</div>
+    <div id="pmStatus" class="pm-status">กำลังโหลดข้อมูล...</div>
+  </div>
+
+  <!-- Control -->
+  <div class="control">
+    <button onclick="togglePower()">🔌 เปิด / ปิด เครื่อง</button>
+    <button onclick="toggleAuto()">🤖 Auto Mode</button>
+  </div>
+
+  <!-- Chart -->
+  <div class="pm-card chart-card">
+    <h3>📈 กราฟ PM2.5</h3>
+    <canvas id="pmChart"></canvas>
+  </div>
+
+  <!-- History -->
+  <h3 class="history-title">📊 ประวัติวันนี้</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>เวลา</th>
+        <th>PM2.5</th>
+        <th>ระดับอากาศ</th>
+      </tr>
+    </thead>
+    <tbody id="history"></tbody>
+  </table>
+
+</main>
+
+<script src="home.js"></script>
+</body>
+</html>

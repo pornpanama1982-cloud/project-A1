@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+<div class="register-card">
+  <h2>Create Account</h2>
+
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <input type="password" id="confirm" placeholder="Confirm Password">
+
+  <button onclick="register()">Create</button>
+
+  <p class="back" onclick="location.href='login.html'">← Back to Login</p>
+</div>
+
+<div id="toast" class="toast">
+  <span class="toast-icon">⚠️</span>
+  <span id="toastText"></span>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

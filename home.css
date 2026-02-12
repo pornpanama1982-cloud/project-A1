@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #2b5876, #4e4376);
+  color: white;
+}
+
+/* Header */
+.header {
+  background: white;
+  color: #333;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Logout Button */
+.logout-btn {
+  background: linear-gradient(135deg, #ff6b6b, #ff3d3d);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(255, 77, 77, 0.35);
+  transition: all 0.25s ease;
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 77, 77, 0.45);
+}
+
+.logout-btn:active {
+  transform: translateY(0);
+}
+
+/* Layout */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* PM Card */
+.pm-card {
+  background: #ccc;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  color: #000;
+  width: 100%; /* 🔥 ทำให้กว้างเต็ม */
+}
+
+.pm-value {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.pm-status {
+  font-size: 18px;
+  margin-top: 8px;
+}
+
+/* สีตามระดับฝุ่น */
+.good-very { background: #4fc3f7; }
+.good { background: #4caf50; }
+.medium { background: #ffeb3b; }
+.bad { background: #ff9800; }
+.very-bad { background: #f44336; }
+
+/* Control */
+.control {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.control button {
+  flex: 1;
+  padding: 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* 🔥 Chart Card (แก้ตรงนี้สำคัญสุด) */
+.chart-card {
+  margin-top: 20px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  width: 100%; /* 🔥 กว้างเท่า pm-card */
+}
+
+.chart-card canvas {
+  width: 100% !important;  /* 🔥 บังคับเต็ม */
+  height: 300px !important;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  color: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #eee;
+}
+
+/* Province Selector */
+.province-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 24px 0;
+}
+
+.province-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  padding: 10px 14px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.province-icon {
+  font-size: 20px;
+}
+
+#provinceSelect {
+  padding: 8px 12px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#provinceSelect:hover {
+  background: #f1f5f9;
+}
+
+#provinceSelect:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56,189,248,0.3);
+}
